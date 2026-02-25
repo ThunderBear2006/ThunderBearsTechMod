@@ -17,15 +17,15 @@
   },
 
   "entrypoints": {
-    "client-postInit": "${p_group}.ClientExampleMod",
-    "client-init": "${p_group}.ClientExampleMod",
-    "client-preInit": "${p_group}.ClientExampleMod",
+    "client-postInit": "${p_group}.ClientMain",
+    "client-init": "${p_group}.ClientMain",
+    "client-preInit": "${p_group}.ClientMain",
 
-    "preInit": "${p_group}.PreInitExampleMod",
-    "init": "${p_group}.InitExampleMod",
-    "postInit": "${p_group}.PostInitExampleMod",
+    "preInit": "${p_group}.Main",
+    "init": "${p_group}.Main",
+    "postInit": "${p_group}.Main",
 
-    "server-init": "${p_group}.ServerExampleMod"
+    "server-init": "${p_group}.ServerMain"
   },
 
   // Comments are supported in here, just ignore the error your code editor may display

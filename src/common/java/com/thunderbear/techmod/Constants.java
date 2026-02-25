@@ -5,7 +5,7 @@ import org.apache.logging.log4j.Logger;
 
 public class Constants {
 
-    public static final String MOD_ID = "example-mod";
+    public static final String MOD_ID = "tb_tech";
     public static final Logger LOGGER = LogManager.getLogger(MOD_ID);
 
 }
